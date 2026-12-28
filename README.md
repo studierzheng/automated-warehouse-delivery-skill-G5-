@@ -9,6 +9,8 @@ skill 源码位于 `skills/automated-warehouse-delivery/`，按使用环境复�
 - **Codex**：复制到 `~/.codex/skills/`；`agents/openai.yaml` 是 Codex 界面元数据。
 - **WorkBuddy**：复制到 `~/.workbuddy/skills/`（用户级）或项目目录下的 `.workbuddy/skills/`（项目级）。WorkBuddy 只读取 `SKILL.md` 与同目录的 references/scripts/assets/tests，不需要 `agents/openai.yaml`。
 
+**一键安装**：把 [INSTALL.md](INSTALL.md) 里的提示词整段复制给 AI 助手，即可让它自动下载并安装本 skill。
+
 调用示例：
 
 ```text

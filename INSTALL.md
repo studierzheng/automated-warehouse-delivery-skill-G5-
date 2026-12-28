@@ -6,7 +6,7 @@
 请帮我把一个 Skill 安装到当前环境。请实际完成安装并验证，不要只给我操作说明。
 
 Skill 名称：automated-warehouse-delivery（自动化立库项目交付）
-来源仓库：https://github.com/studierzheng/desktop-tutorial
+来源仓库：https://github.com/studierzheng/automated-warehouse-delivery-skill-G5-
 仓库内目录：skills/automated-warehouse-delivery
 
 安装步骤：
@@ -14,7 +14,7 @@ Skill 名称：automated-warehouse-delivery（自动化立库项目交付）
    - WorkBuddy：~/.workbuddy/skills/automated-warehouse-delivery（项目级可放 .workbuddy/skills/automated-warehouse-delivery）
    - Codex：~/.codex/skills/automated-warehouse-delivery
 2. 获取仓库（git clone 或下载 ZIP 均可），不要只下载单个 SKILL.md，references、scripts、assets、tests 必须完整保留：
-   git clone https://github.com/studierzheng/desktop-tutorial.git
+   git clone https://github.com/studierzheng/automated-warehouse-delivery-skill-G5-.git
 3. 将仓库中的 skills/automated-warehouse-delivery 整个目录复制到安装目录。如果目标目录已存在，先备份为 automated-warehouse-delivery.bak-<时间> 再替换。
 4. 不要修改 Skill 内的任何文件内容，不要改动 scripts/references/assets/tests。
 5. 安装后检查并报告：
@@ -35,7 +35,7 @@ Skill 名称：automated-warehouse-delivery（自动化立库项目交付）
 ## 手动安装
 
 ```bash
-git clone https://github.com/studierzheng/desktop-tutorial.git
+git clone https://github.com/studierzheng/automated-warehouse-delivery-skill-G5-.git
 ```
 
 然后将 `skills/automated-warehouse-delivery` 整个目录复制到：

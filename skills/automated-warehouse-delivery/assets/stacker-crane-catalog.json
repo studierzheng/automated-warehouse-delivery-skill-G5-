@@ -1,0 +1,156 @@
+{
+  "catalog_note": "示例配置库：型号名称与参数为配置类型占位，不是任何厂家的真实型号、样本或报价。实际项目必须用厂家样本/技术协议数据替换 models 中的记录，并保留 source 出处；不要凭记忆填写型号。",
+  "models": [
+    {
+      "id": "SC-S1000",
+      "model": "单柱标准型（示例 SC-S1000）",
+      "configuration": "单柱、单伸位、单载货台",
+      "rated_load_kg": 1000,
+      "max_lift_height_m": 18,
+      "travel_speed_m_per_min": 180,
+      "lift_speed_m_per_min": 60,
+      "fork_speed_m_per_min": 40,
+      "cycle_time_s": 56,
+      "aisle_width_mm": 1550,
+      "pros": [
+        "结构简单、单机采购成本低",
+        "巷道较窄，占地省",
+        "维护点少，备件通用"
+      ],
+      "cons": [
+        "高速和重载余量小，适合中等吞吐",
+        "单柱刚度低于双柱，重载或高提升时需厂家复核",
+        "单伸位，库容密度一般"
+      ],
+      "source": "示例配置，非厂家样本，须以厂家样本替换",
+      "max_fork_stroke_mm": 1500,
+      "cycle_type": "single",
+      "pallets_per_cycle": 1
+    },
+    {
+      "id": "SC-D1200",
+      "model": "双柱高速型（示例 SC-D1200）",
+      "configuration": "双柱、单伸位、单载货台",
+      "rated_load_kg": 1200,
+      "max_lift_height_m": 21,
+      "travel_speed_m_per_min": 200,
+      "lift_speed_m_per_min": 60,
+      "fork_speed_m_per_min": 40,
+      "cycle_time_s": 55,
+      "aisle_width_mm": 1700,
+      "pros": [
+        "双柱刚度好，适合高提升和较高加速度",
+        "行驶与升降速度快，吞吐余量大",
+        "载荷余量较大，适合 24 m 级净高仓库"
+      ],
+      "cons": [
+        "设备、基础与安装造价高于单柱",
+        "巷道比单柱宽约 150 mm，占用面积增加",
+        "维护点和备件成本增加"
+      ],
+      "source": "示例配置，非厂家样本，须以厂家样本替换",
+      "max_fork_stroke_mm": 1600,
+      "cycle_type": "single",
+      "pallets_per_cycle": 1
+    },
+    {
+      "id": "SC-D1200T",
+      "model": "双柱双伸位型（示例 SC-D1200T）",
+      "configuration": "双柱、双伸位、单载货台",
+      "rated_load_kg": 1200,
+      "max_lift_height_m": 20,
+      "travel_speed_m_per_min": 180,
+      "lift_speed_m_per_min": 55,
+      "fork_speed_m_per_min": 40,
+      "cycle_time_s": 58,
+      "aisle_width_mm": 1650,
+      "pros": [
+        "双伸位减少巷道数量，提高单位面积库容",
+        "适合用地紧张、库容优先的项目",
+        "双柱结构承载余量较好"
+      ],
+      "cons": [
+        "外侧货位需倒库或二次搬运，作业复杂度提高",
+        "双伸位货叉行程长，节拍比单伸位慢",
+        "货位定位和检修要求更高"
+      ],
+      "source": "示例配置，非厂家样本，须以厂家样本替换",
+      "max_fork_stroke_mm": 1600,
+      "cycle_type": "single",
+      "pallets_per_cycle": 1
+    },
+    {
+      "id": "SC-S0800",
+      "model": "单柱经济型（示例 SC-S0800）",
+      "configuration": "单柱、单伸位、轻型",
+      "rated_load_kg": 800,
+      "max_lift_height_m": 16,
+      "travel_speed_m_per_min": 160,
+      "lift_speed_m_per_min": 50,
+      "fork_speed_m_per_min": 35,
+      "cycle_time_s": 60,
+      "aisle_width_mm": 1500,
+      "pros": [
+        "价格最低、结构简单",
+        "适合较小载荷与中低层高"
+      ],
+      "cons": [
+        "额定载荷和提升高度低于本项目要求",
+        "速度较慢，吞吐余量不足"
+      ],
+      "source": "示例配置，非厂家样本，须以厂家样本替换",
+      "max_fork_stroke_mm": 1400,
+      "cycle_type": "single",
+      "pallets_per_cycle": 1
+    },
+    {
+      "id": "SC-D1000",
+      "model": "双柱标准型（示例 SC-D1000）",
+      "configuration": "双柱、单伸位、单载货台",
+      "rated_load_kg": 1000,
+      "max_lift_height_m": 20,
+      "travel_speed_m_per_min": 170,
+      "lift_speed_m_per_min": 55,
+      "fork_speed_m_per_min": 40,
+      "cycle_time_s": 60,
+      "aisle_width_mm": 1600,
+      "pros": [
+        "双柱刚度较好、承载满足 1000 kg",
+        "结构成熟，采购与维护成本中等"
+      ],
+      "cons": [
+        "参考周期较长，吞吐余量小于高速型",
+        "额定载荷和服务高度刚好满足，扩展余量小",
+        "巷道较单柱宽"
+      ],
+      "source": "示例配置，非厂家样本，须以厂家样本替换",
+      "max_fork_stroke_mm": 1550,
+      "cycle_type": "single",
+      "pallets_per_cycle": 1
+    },
+    {
+      "id": "SC-H1500",
+      "model": "双柱重载型（示例 SC-H1500）",
+      "configuration": "双柱、单伸位、重载",
+      "rated_load_kg": 1500,
+      "max_lift_height_m": 18,
+      "travel_speed_m_per_min": 150,
+      "lift_speed_m_per_min": 45,
+      "fork_speed_m_per_min": 30,
+      "cycle_time_s": 75,
+      "aisle_width_mm": 1750,
+      "pros": [
+        "额定载荷大，适合重托盘和重载工况",
+        "结构刚度高，重载稳定性好"
+      ],
+      "cons": [
+        "速度慢、节拍长，按现有台数吞吐不足",
+        "巷道宽、自重大，基础与能耗成本高"
+      ],
+      "source": "示例配置，非厂家样本，须以厂家样本替换",
+      "max_fork_stroke_mm": 1600,
+      "cycle_type": "single",
+      "pallets_per_cycle": 1
+    }
+  ]
+}

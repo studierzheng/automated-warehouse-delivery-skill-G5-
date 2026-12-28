@@ -1,0 +1,8 @@
+interface:
+  display_name: "自动化立库项目交付"
+  short_description: "根据需求书完成立库设计、堆垛机选型与力学/效率校核，生成 Word 交付书及可选托盘 DWG"
+  default_prompt: "使用 $automated-warehouse-delivery，根据附件需求书生成项目交付书。"
+
+policy:
+  allow_implicit_invocation: true
+
